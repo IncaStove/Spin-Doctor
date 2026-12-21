@@ -1,0 +1,10 @@
+<resources>
+    <style name="SpinDoctorTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#0b0704</item>
+        <item name="android:colorBackgroundFloating">#2a1a10</item>
+        <item name="android:colorAccent">#ffe4a0</item>
+    </style>
+    <style name="SpinDoctorSubmenuTheme" parent="SpinDoctorTheme">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

@@ -1,0 +1,2 @@
+101 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/assets/home.png"
+102 ICON "@CMAKE_CURRENT_SOURCE_DIR@/assets/spin_dial.ico"

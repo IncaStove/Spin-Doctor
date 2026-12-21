@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.spindoctor.restored">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="Spin Doctor" android:theme="@style/SpinDoctorTheme" android:allowBackup="false" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:icon="@mipmap/spin" android:roundIcon="@mipmap/spin">
+        <activity android:name="org.spindoctor.ClockWerxActivity" android:exported="false"
+            android:theme="@style/SpinDoctorSubmenuTheme"
+            android:process=":clockwerx" android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="org.spindoctor.ChallengeActivity" android:exported="false"
+            android:theme="@style/SpinDoctorSubmenuTheme"
+            android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="org.spindoctor.desktop.CustomActivity" android:exported="false"
+            android:theme="@style/SpinDoctorSubmenuTheme"
+            android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="org.spindoctor.MainActivity" android:exported="true" android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
